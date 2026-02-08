@@ -1,0 +1,16 @@
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 90vh;
+    color: white;
+    background: url("image/anta.jpg");
+
+}
+
+.carte{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
